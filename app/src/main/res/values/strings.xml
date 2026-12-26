@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">Cara a Cara</string>
+    <string name="home_subtitle">Bluetooth local entre amigos</string>
+    <string name="home_description">Cada um escreve quem o outro é. Todo mundo vê as cartas de todos, menos a própria.</string>
+    <string name="label_your_name">Seu nome</string>
+    <string name="placeholder_your_name">Ex: Lucas, Ana, Pedro…</string>
+    <string name="action_create_room">Criar Sala</string>
+    <string name="action_create_room_sub">Você hospeda e seus amigos entram</string>
+    <string name="action_join_room">Entrar na Sala</string>
+    <string name="action_join_room_sub">Conectar ao celular de quem criou</string>
+    <string name="bt_unavailable_title">Bluetooth indisponível</string>
+    <string name="bt_unavailable_body">Este dispositivo não possui adaptador Bluetooth ativo para criar ou entrar em salas locais.</string>
+    <string name="bt_disabled_title">Bluetooth desligado</string>
+    <string name="bt_disabled_body">Ative o Bluetooth para conectar os celulares da roda.</string>
+    <string name="action_enable_bt">Ativar Bluetooth</string>
+    <string name="bt_permission_title">Permissão de Bluetooth</string>
+    <string name="bt_permission_body">Precisamos de acesso ao Bluetooth para encontrar e conectar os celulares por perto.</string>
+    <string name="action_grant_permissions">Permitir Bluetooth</string>
+    <string name="error_enter_name">Digite seu nome antes de continuar.</string>
+
+    <!-- Join / Discovery -->
+    <string name="join_title">Entrar na Sala</string>
+    <string name="join_scanning">Procurando celulares por perto…</string>
+    <string name="join_scan_idle">Toque no aparelho de quem criou a sala</string>
+    <string name="action_scan_again">Buscar de novo</string>
+    <string name="action_stop_scan">Parar busca</string>
+    <string name="section_nearby_devices">Por perto agora</string>
+    <string name="section_paired_devices">Já pareados</string>
+    <string name="empty_devices_hint">Peça para quem criou a sala tocar em \"Deixar visível\" e busque novamente.</string>
+    <string name="connecting_to_host">Conectando a %1$s…</string>
+    <string name="device_unnamed">Aparelho Bluetooth</string>
+
+    <!-- Lobby -->
+    <string name="lobby_title">Sala do Jogo</string>
+    <string name="lobby_host_badge">Anfitrião</string>
+    <string name="lobby_you_badge">Você</string>
+    <string name="lobby_players_count">%1$d jogadores conectados</string>
+    <string name="lobby_min_players_hint">Conecte pelo menos 2 jogadores (fica ainda melhor com 3 ou mais!).</string>
+    <string name="lobby_waiting_host">Aguardando %1$s começar a rodada…</string>
+    <string name="action_make_discoverable">Deixar celular visível</string>
+    <string name="discoverable_hint">Deixe visível para outros celulares acharem sua sala no Bluetooth.</string>
+    <string name="action_start_round">Começar Rodada</string>
+    <string name="action_leave_room">Sair da sala</string>
+
+    <!-- Writing -->
+    <string name="writing_title">Rodada %1$d</string>
+    <string name="writing_prompt_label">Você vai escolher quem é:</string>
+    <string name="writing_input_label">Quem ou o que essa pessoa é?</string>
+    <string name="writing_input_placeholder">Ex: Neymar, Chaves, Abacaxi, Seu chefe…</string>
+    <string name="writing_secret_tip">Só %1$s NÃO vai ver o que você escreveu!</string>
+    <string name="action_submit_secret">Enviar Segredo</string>
+    <string name="writing_done_title">Segredo enviado!</string>
+    <string name="writing_done_subtitle">Você escolheu a carta de %1$s. Aguardando os outros terminarem…</string>
+    <string name="writing_progress_label">%1$d de %2$d prontos</string>
+    <string name="status_ready">Pronto</string>
+    <string name="status_writing">Escrevendo…</string>
+
+    <!-- Playing -->
+    <string name="playing_title">Cara a Cara · Rodada %1$d</string>
+    <string name="your_card_label">SUA CARTA</string>
+    <string name="your_card_hidden_hint">Pergunte aos outros para descobrir quem você é!</string>
+    <string name="your_card_revealed_label">VOCÊ ERA:</string>
+    <string name="action_reveal_mine">Revelar a minha</string>
+    <string name="reveal_dialog_title">Revelar sua identidade?</string>
+    <string name="reveal_dialog_body">Isso vai mostrar na sua tela quem escolheram para você. Faça isso só quando acertar ou desistir!</string>
+    <string name="action_confirm_reveal">Sim, revelar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="others_section_title">Cartas da roda</string>
+    <string name="others_section_hint">Todos veem estas cartas — só o dono não vê a própria</string>
+    <string name="badge_revealed">Revelou</string>
+    <string name="badge_secret">Em jogo</string>
+    <string name="written_by_you">Você escreveu</string>
+    <string name="action_new_round">Nova Rodada</string>
+    <string name="action_back_to_lobby">Voltar à Sala</string>
+
+    <!-- Leave Confirmation & Navigation -->
+    <string name="leave_dialog_title">Sair da sala?</string>
+    <string name="leave_dialog_host_body">Como você criou a sala, sair vai desconectar todos os jogadores.</string>
+    <string name="leave_dialog_guest_body">Você será desconectado da partida atual.</string>
+    <string name="action_confirm_leave">Sair</string>
+    <string name="cd_back">Voltar</string>
+    <string name="cd_hero_illustration">Ilustração de amigos jogando Cara a Cara com cartas misteriosas via Bluetooth</string>
+    <string name="cd_bluetooth_icon">Bluetooth</string>
+    <string name="cd_secret_card">Carta secreta oculta</string>
+    <string name="cd_expand_card">Ampliar carta de %1$s</string>
+    <string name="action_close">Fechar</string>
+
+    <!-- Errors / Status -->
+    <string name="error_host_closed">O anfitrião encerrou a sala.</string>
+    <string name="error_connection_lost">Conexão Bluetooth perdida com a sala.</string>
+    <string name="error_could_not_connect">Não foi possível conectar. Verifique se a sala está aberta nesse aparelho.</string>
+    <string name="error_start_server">Não foi possível abrir o servidor Bluetooth.</string>
+    <string name="error_room_in_game">A partida já começou nessa sala. Aguarde a próxima rodada no lobby.</string>
+    <string name="info_player_left">%1$s saiu da sala.</string>
+    <string name="info_player_joined">%1$s entrou na sala.</string>
+</resources>

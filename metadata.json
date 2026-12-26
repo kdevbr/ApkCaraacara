@@ -1,0 +1,6 @@
+{
+  "name": "Cara a Cara",
+  "description": "Jogo local de Cara a Cara via Bluetooth: cada jogador escreve a identidade secreta de outro e todos veem tudo, menos a própria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
